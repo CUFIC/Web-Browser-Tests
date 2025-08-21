@@ -1,9 +1,14 @@
 import webbrowser
-#import pyautogui
+import pyautogui
+import os
 import time
 cont = False
 
-#pyautogui.alert("This is a prank! If you are not the person who was supposed to see this, please close this window immediately. If you are the person who was supposed to see this, please continue.")
+
+print(os.environ['DISPLAY'])
+
+"""
+pyautogui.alert("This is a prank! If you are not the person who was supposed to see this, please close this window immediately. If you are the person who was supposed to see this, please continue.")
 
 print("\n\n\n")
 start = input("Press Enter to continue...")
@@ -19,3 +24,4 @@ if start == "":
         cont -= 1
     time.sleep(4)
     webbrowser.open('https://www.youtube.com/shorts/Ay8lynMZ4mE')
+"""
