@@ -2,10 +2,10 @@ import webbrowser
 import pyautogui
 import os
 import time
+import pyvirtualdisplay
 cont = False
-
-
-print(os.environ['DISPLAY'])
+pyvirtualdisplay.Display(visible=0, size=(800, 600)).start()
+#os.environ['DISPLAY'] = ':0'
 
 """
 pyautogui.alert("This is a prank! If you are not the person who was supposed to see this, please close this window immediately. If you are the person who was supposed to see this, please continue.")
